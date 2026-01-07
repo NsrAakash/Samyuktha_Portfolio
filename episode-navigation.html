@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Episode Navigation – Mini UX Case Study</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    background: #0a0a0a;
+    font-family: Inter, Arial, sans-serif;
+    color: #fff;
+  }
+
+  header {
+    /* Reduced horizontal padding to 4% to align better with wider content */
+    padding: 24px 4%;
+    border-bottom: 1px solid #222;
+  }
+
+  header a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.8;
+    font-size: 0.95rem;
+  }
+
+  header a:hover {
+    opacity: 1;
+  }
+
+  .case-study-container {
+    /* Reduced horizontal padding from 8% to 2% to decrease side space */
+    padding: 40px 2%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .case-study-container img {
+    width: 100%;
+    /* Increased max-width from 900px to 1400px to expand content space */
+    max-width: 1400px;
+    border-radius: 16px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+  }
+
+  /* Optional: Ensures images look good on very large screens */
+  @media (min-width: 1600px) {
+    .case-study-container img {
+      max-width: 90%; 
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="case-study-container">
+  <img
+    src="case study.jpg"
+    alt="Episode Navigation UX Case Study"
+  />
+</section>
+
+</body>
+</html>

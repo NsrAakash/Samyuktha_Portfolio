@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Graphic Design Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  /* =========================
+        DOT BACKGROUND
+     ========================== */
+  .dot-bg {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .dot-bg::before {
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    box-shadow:
+      10vw 20vh rgba(255,255,255,0.4),
+      25vw 60vh rgba(255,255,255,0.3),
+      40vw 30vh rgba(255,255,255,0.35),
+      55vw 75vh rgba(255,255,255,0.4),
+      70vw 20vh rgba(255,255,255,0.3),
+      85vw 50vh rgba(255,255,255,0.35),
+      15vw 80vh rgba(255,255,255,0.4),
+      30vw 10vh rgba(255,255,255,0.3),
+      45vw 55vh rgba(255,255,255,0.35),
+      60vw 35vh rgba(255,255,255,0.4),
+      75vw 70vh rgba(255,255,255,0.3),
+      90vw 25vh rgba(255,255,255,0.35);
+    animation: floatDots 20s linear infinite;
+  }
+
+  @keyframes floatDots {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120px); }
+  }
+
+  /* =========================
+        PAGE STYLES
+     ========================== */
+  body {
+    margin: 0;
+    background: #0a0a0a;
+    font-family: 'Inter', Arial, sans-serif;
+    color: #fff;
+  }
+
+  header {
+    padding: 20px 8%;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    background: rgba(10, 10, 10, 0.9);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+  }
+
+  header a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.8;
+  }
+
+  .gallery-section {
+    position: relative;
+    z-index: 1;
+    padding: 40px 10%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* IMAGE LEFT, TEXT RIGHT */
+  .design-row {
+    display: flex;
+    flex-direction: row-reverse; 
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 100px;
+  }
+
+  .text-content {
+    flex: 1;
+    text-align: left;
+  }
+
+  .text-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #fff;
+  }
+
+  .text-content p {
+    color: #b3b3b3;
+    line-height: 1.6;
+    font-size: 1.05rem;
+  }
+
+  .image-content {
+    flex: 1;
+    text-align: center;
+  }
+
+  .image-content img {
+    width: 100%;
+    max-width: 420px; /* Slightly smaller as requested earlier */
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    border: 1px solid #222;
+  }
+
+  @media (max-width: 768px) {
+    .design-row {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  .main-title {
+    text-align: center;
+    padding: 60px 0 20px 0;
+    font-size: 2.5rem;
+    position: relative;
+    z-index: 1;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="dot-bg"></div>
+
+<header>
+  <a href="index.html">← Back to Home</a>
+</header>
+
+<h1 class="main-title">Graphic Design Portfolio</h1>
+
+<div class="gallery-section">
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Instagram Dance Promotion</h2>
+      <p>I created this design for my friend as she started an Instagram page for her dance class. It was designed to be eye-catching and energetic for social media followers.</p>
+    </div>
+    <div class="image-content">
+      <img src="instagram-poster.png" alt="Instagram Dance Poster">
+    </div>
+  </div>
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Taylor Swift Event Poster</h2>
+      <p>Designed this as part of a series for the library to display as posters for events, helping to draw attention to special themed collections.</p>
+    </div>
+    <div class="image-content">
+      <img src="Taylorswift.png" alt="Taylor Swift Poster">
+    </div>
+  </div>
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Netflix Themed Display</h2>
+      <p>Created for library event promotion. This design was used to bridge the gap between popular streaming shows and the books they are based on.</p>
+    </div>
+    <div class="image-content">
+      <img src="Netflix.png" alt="Netflix Poster">
+    </div>
+  </div>
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Mythology Collection</h2>
+      <p>Designed to be displayed near mythology book stacks in the library to make the section more visually engaging for readers.</p>
+    </div>
+    <div class="image-content">
+      <img src="mythology.png" alt="Mythology Poster">
+    </div>
+  </div>
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Library Event 'Start'</h2>
+      <p>A promotional poster for library events, designed to be clear and professional for public display.</p>
+    </div>
+    <div class="image-content">
+      <img src="start.png" alt="Start Poster">
+    </div>
+  </div>
+
+  <div class="design-row">
+    <div class="text-content">
+      <h2>Book Stack Highlights</h2>
+      <p>A smaller graphic designed for the library to highlight specific book stacks and event categories.</p>
+    </div>
+    <div class="image-content">
+      <img src="small.png" alt="Small Graphic">
+    </div>
+  </div>
+
+</div>
+
+<footer style="text-align: center; padding: 60px; color: #555; border-top: 1px solid #222; position: relative; z-index: 1;">
+    © 2025 Mokkarala Naga Sai Lakshmi Samyuktha
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Motion Design Samples</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      padding: 60px;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 70px;
+      font-size: 32px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* =========================
+       DOT BACKGROUND
+    ========================== */
+/* =========================
+   DENSE DOT BACKGROUND
+========================== */
+
+.dot-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dot-bg::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+
+  /* MANY DOTS */
+  box-shadow:
+    10vw 20vh rgba(255,255,255,0.4),
+    25vw 60vh rgba(255,255,255,0.3),
+    40vw 30vh rgba(255,255,255,0.35),
+    55vw 75vh rgba(255,255,255,0.4),
+    70vw 20vh rgba(255,255,255,0.3),
+    85vw 50vh rgba(255,255,255,0.35),
+    15vw 80vh rgba(255,255,255,0.4),
+    30vw 10vh rgba(255,255,255,0.3),
+    45vw 55vh rgba(255,255,255,0.35),
+    60vw 35vh rgba(255,255,255,0.4),
+    75vw 70vh rgba(255,255,255,0.3),
+    90vw 25vh rgba(255,255,255,0.35);
+
+  animation: floatDots 20s linear infinite;
+}
+
+@keyframes floatDots {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-120px);
+  }
+}
+
+
+    /* =========================
+       CONTENT
+    ========================== */
+
+    .project {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      margin-bottom: 90px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .video-box {
+      flex: 0 0 420px;
+    }
+
+    .video-box video {
+      width: 100%;
+      border-radius: 20px;
+      background: #111;
+      object-fit: contain;
+    }
+
+    .content {
+      max-width: 520px;
+    }
+
+    .content h2 {
+      margin-bottom: 16px;
+      font-size: 26px;
+    }
+
+    .content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    @media (max-width: 900px) {
+      .project {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🔹 VISIBLE DOTS -->
+  <div class="dot-bg">
+    <span class="dot" style="top:20%; left:15%; animation-delay:0s;"></span>
+    <span class="dot" style="top:40%; left:35%; animation-delay:2s;"></span>
+    <span class="dot" style="top:60%; left:55%; animation-delay:4s;"></span>
+    <span class="dot" style="top:30%; left:75%; animation-delay:1s;"></span>
+    <span class="dot" style="top:70%; left:85%; animation-delay:3s;"></span>
+    <span class="dot" style="top:50%; left:10%; animation-delay:5s;"></span>
+    <span class="dot" style="top:80%; left:45%; animation-delay:6s;"></span>
+  </div>
+
+  <h1>Motion Design Samples</h1>
+
+  <!-- VIDEO 1 -->
+  <div class="project">
+    <div class="video-box">
+      <video controls muted preload="metadata">
+        <source src="motion1.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="content">
+      <h2>UI Micro-interaction</h2>
+      <p>
+        Smooth motion design focusing on subtle feedback and transitions.
+        Made with Figma.
+      </p>
+    </div>
+  </div>
+
+  <!-- VIDEO 2 -->
+  <div class="project">
+    <div class="video-box">
+      <video controls muted preload="metadata">
+        <source src="motion2.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="content">
+      <h2>Product Transition Animation</h2>
+      <p>
+        Clean transitions guiding users naturally through the interface.
+        Made with Figma + Lottie.
+      </p>
+    </div>
+  </div>
+
+  <!-- VIDEO 3 -->
+  <div class="project">
+    <div class="video-box">
+      <video controls muted preload="metadata">
+        <source src="motion3.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="content">
+      <h2>Visual Storytelling Motion</h2>
+      <p>
+        Motion design using rhythm and spacing to create a calm,
+        engaging experience.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
